@@ -254,17 +254,16 @@ const maintenanceDinner = [
     "🍛 Dal + Chapati"
 ];
 
-// ===============================
+
 // Random Meal Function
-// ===============================
+
 
 function getRandomMeal(arr) {
     return arr[Math.floor(Math.random() * arr.length)];
 }
 
-// ===============================
+
 // Main Function
-// ===============================
 
 function generatePlan() {
 
@@ -324,21 +323,58 @@ function generatePlan() {
     let ageAdvice = "";
 
     if (age >= 15 && age <= 20) {
-        ageGroup = "Teenager";
-        ageAdvice = "Focus on balanced nutrition, protein intake and proper sleep.";
-    }
-    else if (age >= 21 && age <= 35) {
-        ageGroup = "Young Adult";
-        ageAdvice = "Best age for muscle building and fat loss.";
-    }
-    else if (age >= 36 && age <= 50) {
-        ageGroup = "Adult";
-        ageAdvice = "Maintain strength training and mobility exercises.";
-    }
-    else {
-        ageGroup = "Senior Adult";
-        ageAdvice = "Focus on joint health, flexibility and balanced nutrition.";
-    }
+
+    ageGroup = "Teenager";
+
+    ageAdvice = `
+     Focus on muscle growth and overall development.<br>
+     Consume high-protein meals and healthy carbs.<br>
+     Sleep at least 8-9 hours daily.<br>
+     Avoid junk food and sugary drinks.<br>
+     Learn proper workout form before lifting heavy weights.
+    `;
+
+}
+else if (age >= 21 && age <= 35) {
+
+    ageGroup = "Young Adult";
+
+    ageAdvice = `
+     Best age for muscle building and fat loss.<br>
+     Follow progressive overload training.<br>
+     Consume sufficient protein and calories.<br>
+     Stay hydrated throughout the day.<br>
+     Maintain consistency in workouts and recovery.
+    `;
+
+}
+else if (age >= 36 && age <= 50) {
+
+    ageGroup = "Adult";
+
+    ageAdvice = `
+     Focus on maintaining muscle mass and strength.<br>
+     Include mobility and flexibility exercises.<br>
+     Prioritize joint health and recovery.<br>
+     Reduce processed food intake.<br>
+     Maintain a balanced diet with adequate protein.
+    `;
+
+}
+else {
+
+    ageGroup = "Senior Adult";
+
+    ageAdvice = `
+     Focus on healthy aging and mobility.<br>
+     Perform light strength training regularly.<br>
+     Include walking and stretching exercises.<br>
+     Consume calcium and protein-rich foods.<br>
+     Prioritize heart health and hydration.
+    `;
+
+}
+
 
     // BMR
 
@@ -429,7 +465,7 @@ function generatePlan() {
 
 
 
-    // Meal Plan
+    
 
     // Meal Plan
 
@@ -776,7 +812,7 @@ function generatePlan() {
 </p>
       <p class="goal-badge">${goal.toUpperCase()}</p>
       <p><strong>Age Group:</strong> ${ageGroup}</p>
-      <p><strong>Recommendation:</strong> ${ageAdvice}</p>
+      <p><strong>Age Based Recommendation:</strong> ${ageAdvice}</p>
 
       <hr>
 
