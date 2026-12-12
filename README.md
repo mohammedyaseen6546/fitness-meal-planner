@@ -18,7 +18,7 @@ Fitness Meal Planner is a responsive web application that helps users calculate 
 
 ## Live Demo
 
-https://fitness-meal-plannerr.vercel.app/
+https://fitness-meal-planner-v2.vercel.app/
 
 ## Installation
 
